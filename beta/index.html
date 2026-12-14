@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blossom, GymBuddy & Yogipath beta</title>
+<title>Blossom, GymBuddy, Yogipath & Business Pulse beta</title>
 <style>
   :root { --bg:#fbf8f3; --fg:#23302d; --muted:#5d6b67; --card:#ffffff; --line:#e4ddd2; }
   @media (prefers-color-scheme: dark) { :root { --bg:#121615; --fg:#e8eeec; --muted:#a3b1ad; --card:#1b2120; --line:#2b3332; } }
@@ -21,7 +21,14 @@
   .btns { display:grid; gap:10px; }
   .btn { display:flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:12px 16px; border-radius:14px; text-decoration:none; font-weight:700; color:#fff; }
   .ios { background:#111; } .android { background:#1a8f5a; } .play { background:#3b6fd8; }
-  .blossom .android { background:#1f9a7c; } .gym .android { background:#6b8f00; } .yogi .android { background:#b8694f; } .soon { opacity:.55; cursor:default; }
+  .blossom .android { background:#1f9a7c; } .gym .android { background:#6b8f00; } .soon { opacity:.55; cursor:default; }
+  .yogi .android { background:#b8694f; } .biz .android { background:#00676a; }
+  .desc { margin:0 0 12px; }
+  .demo { display:block; width:100%; max-width:300px; margin:4px auto 14px; border-radius:18px; border:1px solid var(--line); background:#000; aspect-ratio:9/19.5; }
+  .demo.reel { aspect-ratio:9/16; }
+  .try { background:var(--bg); border-radius:14px; padding:10px 14px; margin:0 0 14px; font-size:.95rem; }
+  .try strong { display:block; margin-bottom:2px; }
+  .try ol { margin:4px 0 0; padding-inline-start:20px; } .try li { margin:2px 0; }
   .hint { font-size:.85rem; color:var(--muted); margin:8px 2px 0; }
   details { margin-top:22px; } summary { cursor:pointer; font-weight:700; }
   footer { margin-top:28px; font-size:.9rem; color:var(--muted); }
@@ -32,10 +39,13 @@
 <main>
 <nav><a href="fa.html">فارسی</a></nav>
 <span class="beta">🧪 BETA · TEST VERSION</span>
-<h1>Help me test Blossom, GymBuddy &amp; Yogipath</h1>
+<h1>Help me test Blossom, GymBuddy, Yogipath &amp; Business Pulse</h1>
 <p class="lead">These are test versions: expect a few bugs, and please tell me what you think. Free on iPhone and Android.</p>
 <div class="app blossom">
-  <div class="head"><img src="blossom.png" alt=""><div><h2>Blossom 1.6</h2><p>Small daily habits, challenges with friends, a kind community.</p></div></div>
+  <div class="head"><img src="blossom.png" alt=""><div><h2>Blossom 1.6</h2><p>Small daily habits, check-ins, journaling and a kind community.</p></div></div>
+  <p class="desc">A calm space to check in with yourself: how you feel, what is on your mind, small habits and goals. New in 1.6: private groups for you and your friends, and translating posts right on your phone.</p>
+  <video class="demo reel" src="videos/blossom-demo-en.mp4" poster="videos/blossom-demo-en.jpg" controls muted playsinline preload="none" aria-label="Demo video: Blossom 1.6"></video>
+  <div class="try"><strong>How to try it</strong><ol><li>Skip sign-in: everything works without an account.</li><li>On Home, answer “How was today, really?” and open <em>My room</em> to decorate it.</li><li>Plan tab: add a to-do in two taps.</li><li>Community → Groups: start a private group and share its invite code.</li></ol></div>
   <div class="btns">
     <a class="btn ios" href="https://testflight.apple.com/join/uXFq592E"> iPhone: join on TestFlight</a>
     <a class="btn android" href="Blossom-1.6-24.apk" download>📱 Android: download the app (94 MB)</a>
@@ -44,16 +54,32 @@
 </div>
 <div class="app gym">
   <div class="head"><img src="gymbuddy.png" alt=""><div><h2>GymBuddy 1.2</h2><p>Your gym plan in your pocket: 985 exercises, rest timer, cloud backup.</p></div></div>
+  <p class="desc">Pick a ready-made plan or build your own, then follow it set by set: photos of every move, the muscles it works, weights and reps, an automatic rest timer and your progress over time.</p>
+  <video class="demo" src="videos/gymbuddy-demo.mp4" poster="videos/gymbuddy-demo.jpg" controls muted playsinline preload="none" aria-label="Demo video: GymBuddy 1.2"></video>
+  <div class="try"><strong>How to try it</strong><ol><li>Train → <em>Ready-made plans</em> → First steps → Use this plan.</li><li>Tap <em>Start workout</em>, set the kg and reps, tap DONE: the rest timer starts.</li><li>Check Progress and Body after a workout or two.</li></ol></div>
   <div class="btns">
     <a class="btn ios" href="https://testflight.apple.com/join/yzF5Scqt"> iPhone: join on TestFlight</a>
-    <a class="btn android" href="GymBuddy-1.2-9.apk" download>📱 Android: download the app (23 MB)</a>
+    <a class="btn android" href="GymBuddy-1.2-10.apk" download>📱 Android: download the app (23 MB)</a>
   </div>
 </div>
 <div class="app yogi">
   <div class="head"><img src="yogipath.png" alt=""><div><h2>Yogipath 1.0</h2><p>The 8 limbs of yoga, step by step: short lessons, quizzes, poses and a practice timer.</p></div></div>
+  <p class="desc">Learn yoga beyond the mat, one limb at a time: bite-size lessons from the tradition, a quick quiz, a small practice for the day, and guided sequences like Sun Salutation with animated poses and breath counting. In 7 languages.</p>
+  <video class="demo" src="videos/yogipath-demo.mp4" poster="videos/yogipath-demo.jpg" controls muted playsinline preload="none" aria-label="Demo video: Yogipath 1.0"></video>
+  <div class="try"><strong>How to try it</strong><ol><li>Answer the four welcome questions and choose your space.</li><li>Path: tap <em>Start</em> on Yama for your first lesson and quiz.</li><li>Practice → <em>Sun Salutation A</em> → Start, and follow the figure breath by breath.</li></ol></div>
   <div class="btns">
     <a class="btn ios" href="https://testflight.apple.com/join/D9afKSQn"> iPhone: join on TestFlight</a>
-    <a class="btn android" href="Yogipath-1.0-5.apk" download>📱 Android: download the app (4 MB)</a>
+    <a class="btn android" href="Yogipath-1.0-6.apk" download>📱 Android: download the app (4 MB)</a>
+  </div>
+</div>
+<div class="app biz">
+  <div class="head"><img src="businesspulse.png" alt=""><div><h2>Business Pulse 1.0</h2><p>Bookings kept, clients kept: one app for a small business.</p></div></div>
+  <p class="desc">For salons, tutors, therapists and small shops: bookings and a day calendar, client folders with notes, a waitlist that fills no-show gaps, and insights on what the day earned and who to win back.</p>
+  <video class="demo" src="videos/businesspulse-demo.mp4" poster="videos/businesspulse-demo.jpg" controls muted playsinline preload="none" aria-label="Demo video: Business Pulse 1.0"></video>
+  <div class="try"><strong>How to try it</strong><ol><li>Try the demo: Settings → <em>Stage demo mode</em> → Restart now. It opens a sample salon day; your own data is kept separately.</li><li>Bookings: tap a client to open their folder, mark them arrived, or mark a no-show and tap <em>Offer</em> to give the slot to the waitlist.</li><li>Tap → on the bar at the bottom to move through the day. Home → chart icon shows the insights.</li><li>To leave the demo, switch Stage demo mode off again.</li></ol></div>
+  <div class="btns">
+    <a class="btn ios" href="https://testflight.apple.com/join/UEZ8pK8M"> iPhone: join on TestFlight</a>
+    <a class="btn android" href="BusinessPulse-1.0-1.apk" download>📱 Android: download the app (17 MB)</a>
   </div>
 </div>
 <details><summary>How to install</summary>

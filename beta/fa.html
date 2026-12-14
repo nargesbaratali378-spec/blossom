@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نسخهٔ آزمایشی شکوفه، جیم‌بادی و یوگی‌پث</title>
+<title>نسخهٔ آزمایشی شکوفه، جیم‌بادی، یوگی‌پث و Business Pulse</title>
 <style>
   :root { --bg:#fbf8f3; --fg:#23302d; --muted:#5d6b67; --card:#ffffff; --line:#e4ddd2; }
   @media (prefers-color-scheme: dark) { :root { --bg:#121615; --fg:#e8eeec; --muted:#a3b1ad; --card:#1b2120; --line:#2b3332; } }
@@ -21,7 +21,14 @@
   .btns { display:grid; gap:10px; }
   .btn { display:flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:12px 16px; border-radius:14px; text-decoration:none; font-weight:700; color:#fff; }
   .ios { background:#111; } .android { background:#1a8f5a; } .play { background:#3b6fd8; }
-  .blossom .android { background:#1f9a7c; } .gym .android { background:#6b8f00; } .yogi .android { background:#b8694f; } .soon { opacity:.55; cursor:default; }
+  .blossom .android { background:#1f9a7c; } .gym .android { background:#6b8f00; } .soon { opacity:.55; cursor:default; }
+  .yogi .android { background:#b8694f; } .biz .android { background:#00676a; }
+  .desc { margin:0 0 12px; }
+  .demo { display:block; width:100%; max-width:300px; margin:4px auto 14px; border-radius:18px; border:1px solid var(--line); background:#000; aspect-ratio:9/19.5; }
+  .demo.reel { aspect-ratio:9/16; }
+  .try { background:var(--bg); border-radius:14px; padding:10px 14px; margin:0 0 14px; font-size:.95rem; }
+  .try strong { display:block; margin-bottom:2px; }
+  .try ol { margin:4px 0 0; padding-inline-start:20px; } .try li { margin:2px 0; }
   .hint { font-size:.85rem; color:var(--muted); margin:8px 2px 0; }
   details { margin-top:22px; } summary { cursor:pointer; font-weight:700; }
   footer { margin-top:28px; font-size:.9rem; color:var(--muted); }
@@ -32,10 +39,13 @@
 <main>
 <nav><a href="index.html">English</a></nav>
 <span class="beta">🧪 نسخهٔ آزمایشی</span>
-<h1>کمکم کن شکوفه، جیم‌بادی و یوگی‌پث رو تست کنیم</h1>
+<h1>کمکم کن شکوفه، جیم‌بادی، یوگی‌پث و Business Pulse رو تست کنیم</h1>
 <p class="lead">این‌ها نسخهٔ آزمایشی‌ان: ممکنه باگ داشته باشن، و نظرت برام خیلی مهمه. روی آیفون و اندروید رایگانه.</p>
 <div class="app blossom">
-  <div class="head"><img src="blossom.png" alt=""><div><h2>شکوفه ۱٫۶</h2><p>عادت‌های کوچیک روزانه، چالش با دوستان، یه دورهمی مهربون.</p></div></div>
+  <div class="head"><img src="blossom.png" alt=""><div><h2>شکوفه ۱٫۶</h2><p>عادت‌های کوچیک روزانه، چک‌این، دفترچه و یه دورهمی مهربون.</p></div></div>
+  <p class="desc">یه جای آروم برای اینکه با خودت چک‌این کنی: حالت چطوره، چی تو ذهنته، عادت‌ها و هدف‌های کوچیک. تازه‌های ۱٫۶: گروه‌های خصوصی برای خودت و دوستات، و ترجمهٔ پست‌ها روی خود گوشی.</p>
+  <video class="demo reel" src="videos/blossom-demo-fa.mp4" poster="videos/blossom-demo-fa.jpg" controls muted playsinline preload="none" aria-label="ویدیوی دمو: شکوفه ۱٫۶"></video>
+  <div class="try"><strong>چطور امتحانش کنم</strong><ol><li>ورود لازم نیست: همه‌چیز بدون حساب کار می‌کنه.</li><li>توی خانه به «امروز واقعاً چطور گذشت؟» جواب بده و «اتاق من» رو باز کن و تزئینش کن.</li><li>برنامه: با دو تا ضربه یه کار اضافه کن.</li><li>دورهمی ← گروه‌ها: یه گروه خصوصی بساز و کد دعوتش رو بفرست.</li></ol></div>
   <div class="btns">
     <a class="btn ios" href="https://testflight.apple.com/join/uXFq592E"> آیفون: عضویت در TestFlight</a>
     <a class="btn android" href="Blossom-1.6-24.apk" download>📱 اندروید: دانلود برنامه (۹۴ مگابایت)</a>
@@ -44,16 +54,32 @@
 </div>
 <div class="app gym">
   <div class="head"><img src="gymbuddy.png" alt=""><div><h2>جیم‌بادی ۱٫۲</h2><p>برنامهٔ باشگاهت توی جیبت: ۹۸۵ حرکت، تایمر استراحت، پشتیبان ابری.</p></div></div>
+  <p class="desc">یه برنامهٔ آماده انتخاب کن یا خودت بساز، بعد ست به ست دنبالش کن: عکس هر حرکت، عضله‌هایی که کار می‌کنه، وزنه و تکرار، تایمر استراحت خودکار و پیشرفتت در طول زمان.</p>
+  <video class="demo" src="videos/gymbuddy-demo.mp4" poster="videos/gymbuddy-demo.jpg" controls muted playsinline preload="none" aria-label="ویدیوی دمو: جیم‌بادی ۱٫۲"></video>
+  <div class="try"><strong>چطور امتحانش کنم</strong><ol><li>Train ← Ready-made plans ← First steps ← Use this plan.</li><li>Start workout رو بزن، وزنه و تکرار رو تنظیم کن و DONE رو بزن: تایمر استراحت شروع می‌شه.</li><li>بعد از یکی دو تمرین، Progress و Body رو ببین.</li></ol></div>
   <div class="btns">
     <a class="btn ios" href="https://testflight.apple.com/join/yzF5Scqt"> آیفون: عضویت در TestFlight</a>
-    <a class="btn android" href="GymBuddy-1.2-9.apk" download>📱 اندروید: دانلود برنامه (۲۳ مگابایت)</a>
+    <a class="btn android" href="GymBuddy-1.2-10.apk" download>📱 اندروید: دانلود برنامه (۲۳ مگابایت)</a>
   </div>
 </div>
 <div class="app yogi">
   <div class="head"><img src="yogipath.png" alt=""><div><h2>یوگی‌پث ۱٫۰</h2><p>هشت شاخهٔ یوگا، قدم به قدم: درس‌های کوتاه، آزمونک، حرکت‌ها و تایمر تمرین.</p></div></div>
+  <p class="desc">یوگا رو فراتر از تشک یاد بگیر، یه شاخه در هر قدم: درس‌های کوتاه از سنت یوگا، یه آزمونک سریع، یه تمرین کوچیک برای امروز، و تمرین‌های راهنما مثل سلام به خورشید با حرکت‌های متحرک و شمارش نفس. به ۷ زبان.</p>
+  <video class="demo" src="videos/yogipath-demo.mp4" poster="videos/yogipath-demo.jpg" controls muted playsinline preload="none" aria-label="ویدیوی دمو: یوگی‌پث ۱٫۰"></video>
+  <div class="try"><strong>چطور امتحانش کنم</strong><ol><li>به چهار سؤال خوش‌آمد جواب بده و فضای خودت رو انتخاب کن.</li><li>مسیر: روی «شروع» یاما بزن تا اولین درس و آزمونکت رو ببینی.</li><li>تمرین ← سلام به خورشید A ← شروع، و نفس به نفس همراه حرکت‌ها برو.</li></ol></div>
   <div class="btns">
     <a class="btn ios" href="https://testflight.apple.com/join/D9afKSQn"> آیفون: عضویت در TestFlight</a>
-    <a class="btn android" href="Yogipath-1.0-5.apk" download>📱 اندروید: دانلود برنامه (۴ مگابایت)</a>
+    <a class="btn android" href="Yogipath-1.0-6.apk" download>📱 اندروید: دانلود برنامه (۴ مگابایت)</a>
+  </div>
+</div>
+<div class="app biz">
+  <div class="head"><img src="businesspulse.png" alt=""><div><h2>Business Pulse ۱٫۰</h2><p>نوبت‌ها سر جاشون، مشتری‌ها هم: یه برنامه برای کسب‌وکار کوچیک.</p></div></div>
+  <p class="desc">برای سالن‌ها، معلم‌ها، مشاورها و مغازه‌های کوچیک: نوبت‌دهی و تقویم روز، پروندهٔ مشتری با یادداشت، فهرست انتظار که جای غایب‌ها رو پر می‌کنه، و گزارش اینکه امروز چقدر درآمد داشتی و کدوم مشتری‌ها رو باید برگردونی.</p>
+  <video class="demo" src="videos/businesspulse-demo.mp4" poster="videos/businesspulse-demo.jpg" controls muted playsinline preload="none" aria-label="ویدیوی دمو: Business Pulse ۱٫۰"></video>
+  <div class="try"><strong>چطور امتحانش کنم</strong><ol><li>دمو رو امتحان کن: تنظیمات ← «حالت نمایش (دمو)» ← «راه‌اندازی دوباره». یه روز نمونه در سالن باز می‌شه و داده‌های خودت جدا می‌مونه.</li><li>نوبت‌ها: روی یه مشتری بزن تا پرونده‌ش رو ببینی، «حاضر شد» رو بزن، یا «غیبت» رو بزن و با «پیشنهاد» وقتش رو به فهرست انتظار بده.</li><li>با دکمهٔ → در نوار پایین، روز رو جلو ببر. خانه ← آیکون نمودار (گزارش کسب‌وکار) درآمد و آمار روز رو نشون می‌ده.</li><li>برای بیرون اومدن از دمو، «حالت نمایش» رو دوباره خاموش کن.</li></ol></div>
+  <div class="btns">
+    <a class="btn ios" href="https://testflight.apple.com/join/UEZ8pK8M"> آیفون: عضویت در TestFlight</a>
+    <a class="btn android" href="BusinessPulse-1.0-1.apk" download>📱 اندروید: دانلود برنامه (۱۷ مگابایت)</a>
   </div>
 </div>
 <details><summary>چطور نصبش کنم؟</summary>
